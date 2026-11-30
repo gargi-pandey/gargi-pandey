@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:1e1b4b,50:4c1d95,100:1d4ed8&height=240&section=header&text=Gargi%20Pandey&fontSize=58&fontColor=e9e5ff&fontAlignY=42&animation=twinkling&desc=ML%20%7C%20GenAI%20%7C%20Cloud&descSize=18&descColor=a5b4fc&descAlignY=62" alt="Gargi Pandey - ML, GenAI, Cloud" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:1d4ed8&height=220&section=header&text=Gargi%20Pandey&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=ML%20%7C%20GenAI%20%7C%20Cloud&descSize=18&descColor=c7d2fe&descAlignY=58" alt="Gargi Pandey - ML, GenAI, Cloud" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=560&height=40&lines=third-year+BTech%2C+AI+and+ML;learning+GenAI+and+RAG;curious+about+AI+infrastructure;AWS+certified" alt="Typing animation: third-year BTech in AI and ML, learning GenAI and RAG, curious about AI infrastructure, AWS certified"/>
 
@@ -114,6 +114,6 @@ If you are working on something in AI, ML or cloud and want to talk about it, Li
 
 <a href="https://linkedin.com/in/gargi-pandey-46a871402"><img src="https://img.shields.io/badge/LinkedIn-Gargi_Pandey-1d4ed8?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:1d4ed8,50:4c1d95,100:1e1b4b&height=120&section=footer&reversal=true" alt="" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:4c1d95,100:1e1b4b&height=100&section=footer" alt="" width="100%"/>
 
 </div>
