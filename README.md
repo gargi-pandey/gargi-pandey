@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:1d4ed8&height=220&section=header&text=Gargi%20Pandey&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=ML%20%7C%20GenAI%20%7C%20Cloud&descSize=18&descColor=c7d2fe&descAlignY=58" alt="Gargi Pandey - ML, GenAI, Cloud" width="100%"/>
@@ -12,48 +13,37 @@
 
 <br/>
 
-```text
-$ whoami
-gargi pandey
+## About Me
 
-$ cat about.txt
-third-year BTech, specializing in AI and ML
-leaning towards ML engineering, GenAI, RAG and AI infrastructure
-AWS certified
-likes building things that actually work, not just notebooks that run once
-
-$ cat status.txt
-currently : learning GenAI, RAG and cloud
-projects  : on the way, will land here soon
-```
+Third-year BTech student specializing in Artificial Intelligence and Machine Learning, with a strong interest in Machine Learning Engineering and Cloud Computing. Focused on understanding ML model development, deployment, and scalable cloud infrastructure, with AWS certification and an interest in building and deploying practical AI-driven systems. Exploring Generative AI and Retrieval-Augmented Generation (RAG) as complementary areas of technical growth.
 
 <br/>
 
-## What I work with
+## Tech Stack
 
-<table>
-<tr>
-<td width="33%" valign="top">
+### Programming
 
-**AI / ML**<br/>
-Machine Learning
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
+</p>
 
-</td>
-<td width="33%" valign="top">
+### Machine Learning & AI
 
-**Generative AI**<br/>
-Generative AI<br/>
-Retrieval-Augmented Generation
+<p>
+  <img src="https://img.shields.io/badge/Machine_Learning-6C4AB6?style=for-the-badge" alt="Machine Learning"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-8A63D2?style=for-the-badge" alt="Deep Learning"/>
+  <img src="https://img.shields.io/badge/Generative_AI-7B61FF?style=for-the-badge" alt="Generative AI"/>
+  <img src="https://img.shields.io/badge/RAG-5B4BCE?style=for-the-badge" alt="RAG"/>
+</p>
 
-</td>
-<td width="33%" valign="top">
+### Cloud & Tools
 
-**Cloud and tools**<br/>
-<img src="https://skillicons.dev/icons?i=aws,github&theme=dark" alt="AWS and GitHub icons"/>
-
-</td>
-</tr>
-</table>
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+</p>
 
 <!--
 TODO (Gargi): add languages, libraries and tools only after you have actually
